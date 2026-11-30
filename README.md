@@ -210,9 +210,6 @@ Documentação completa da API: [link para Swagger, Postman ou `docs/api.md`]
 | Nome | Matrícula | Função no projeto |
 | --- | --- | --- |
 | Valentina B. Soares | 22507363 | [Ex.: coordenação / backend / frontend / testes / documentação] |
-| Giovanna Hamú C. | [000000] | [Ex.: backend] |
-| [Nome completo] | [000000] | [Ex.: frontend] |
-| [Nome completo] | [000000] | [Ex.: testes e documentação] |
 
 **Professor(a) responsável:** Felippe Pires Ferreira
 
@@ -391,6 +388,6 @@ Este material destina-se a fins educacionais. Verifique com a disciplina se o c�
 
 ### Contato
 
-Dúvidas sobre o projeto: valentina.bsoares@sempreceub.com ou giovanna.hamuc@sempreceub.com
+Dúvidas sobre o projeto: valentina.bsoares@sempreceub.com
 
 **Agradecimentos:** Professor(a): Fellipe Pires Ferreira, materiais da disciplina de Desenvolvimento Web
